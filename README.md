@@ -9,7 +9,7 @@
 
 <div align="center">
 
-  [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santanumajumdar@example.com)
+  [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santanu.majumdar@hotmail.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/santanumajumdar)
   [![Topmate](https://img.shields.io/badge/Topmate-Book_a_call-ff6b6b?style=for-the-badge&logo=topmate)](https://topmate.io/santanumajumdar)
 
@@ -45,7 +45,7 @@
 
 As a TPM, I believe in staying technical. Here are working tools I've built to solve real engineering & operational challenges:
 
-* **TPM Automation**: [`jira-status-summarizer`](https://github.com/santanumajumdar/jira-status-summarizer), [`ai-risk-detector`](https://github.com/santanumajumdar/ai-risk-detector), [`prd-to-user-stories`](https://github.com/santanumajumdar/prd-to-user-stories)
+* **TPM Automation**: [`claude-tpm-mcp-skills`](https://github.com/santanumajumdar/claude-tpm-mcp-skills), [`jira-status-summarizer`](https://github.com/santanumajumdar/jira-status-summarizer), [`ai-risk-detector`](https://github.com/santanumajumdar/ai-risk-detector), [`prd-to-user-stories`](https://github.com/santanumajumdar/prd-to-user-stories)
 * **AI Agents & RAG**: [`agentic-rag-search`](https://github.com/santanumajumdar/agentic-rag-search), [`github-repo-summarizer`](https://github.com/santanumajumdar/github-repo-summarizer), [`whisper-voice-notes`](https://github.com/santanumajumdar/whisper-voice-notes)
 * **Web & Data Apps**: [`modern-task-board`](https://github.com/santanumajumdar/modern-task-board), [`streamlit-data-insights`](https://github.com/santanumajumdar/streamlit-data-insights), [`cross-team-dependency-mapper`](https://github.com/santanumajumdar/cross-team-dependency-mapper)
 
