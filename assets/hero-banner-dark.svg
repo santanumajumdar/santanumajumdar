@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Santanu Majumdar - Technical Program Manager Leader">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1a1333" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#bgDark)" />
+  <rect width="900" height="220" rx="16" fill="url(#gridDark)" />
+  <rect x="1" y="1" width="898" height="218" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+  <rect x="40" y="34" width="820" height="3" rx="1.5" fill="url(#accentLine)" />
+
+  <!-- Status Pill -->
+  <rect x="40" y="54" width="295" height="26" rx="13" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45" />
+  <circle cx="56" cy="67" r="4" fill="#34d399" />
+  <text x="68" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#6ee7b7" letter-spacing="0.4">
+    TPM LEADER @ AMAZON INDIA · BANGALORE
+  </text>
+
+  <!-- Main Heading -->
+  <text x="40" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+    Santanu Majumdar
+  </text>
+  <text x="40" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#cbd5e1">
+    AI Architecture · Model Context Protocol (MCP) Infrastructure · 0-to-1 Program Execution
+  </text>
+
+  <!-- KPI Stat Chips -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="40" y="168" width="185" height="30" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="54" y="187" font-size="12" font-weight="700" fill="#38bdf8">534+</text>
+    <text x="90" y="187" font-size="12" fill="#e2e8f0">AI &amp; TPM Skills</text>
+
+    <rect x="237" y="168" width="195" height="30" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="251" y="187" font-size="12" font-weight="700" fill="#a78bfa">120</text>
+    <text x="281" y="187" font-size="12" fill="#e2e8f0">FastMCP Servers</text>
+
+    <rect x="444" y="168" width="195" height="30" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="458" y="187" font-size="12" font-weight="700" fill="#fb923c">2,300+</text>
+    <text x="506" y="187" font-size="12" fill="#e2e8f0">Annual Commits</text>
+
+    <rect x="651" y="168" width="209" height="30" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
+    <text x="665" y="187" font-size="12" font-weight="700" fill="#34d399">4</text>
+    <text x="679" y="187" font-size="12" fill="#e2e8f0">Claude Cert Prep Tracks</text>
+  </g>
+</svg>
