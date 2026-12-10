@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" role="img" aria-label="Santanu Majumdar - Technical Program Manager Leader">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="55%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#eef2ff" />
+    </linearGradient>
+    <linearGradient id="accentLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0f172a" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#bgLight)" />
+  <rect width="900" height="220" rx="16" fill="url(#gridLight)" />
+  <rect x="1" y="1" width="898" height="218" rx="15" fill="none" stroke="#cbd5e1" stroke-width="1" />
+  <rect x="40" y="34" width="820" height="3" rx="1.5" fill="url(#accentLineLight)" />
+
+  <rect x="40" y="54" width="295" height="26" rx="13" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.35" />
+  <circle cx="56" cy="67" r="4" fill="#059669" />
+  <text x="68" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#047857" letter-spacing="0.4">
+    TPM LEADER @ AMAZON INDIA · BANGALORE
+  </text>
+
+  <text x="40" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" letter-spacing="-0.5">
+    Santanu Majumdar
+  </text>
+  <text x="40" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#475569">
+    AI Architecture · Model Context Protocol (MCP) Infrastructure · 0-to-1 Program Execution
+  </text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="40" y="168" width="185" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+    <text x="54" y="187" font-size="12" font-weight="700" fill="#0284c7">534+</text>
+    <text x="90" y="187" font-size="12" fill="#334155">AI &amp; TPM Skills</text>
+
+    <rect x="237" y="168" width="195" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+    <text x="251" y="187" font-size="12" font-weight="700" fill="#7c3aed">120</text>
+    <text x="281" y="187" font-size="12" fill="#334155">FastMCP Servers</text>
+
+    <rect x="444" y="168" width="195" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+    <text x="458" y="187" font-size="12" font-weight="700" fill="#ea580c">2,300+</text>
+    <text x="506" y="187" font-size="12" fill="#334155">Annual Commits</text>
+
+    <rect x="651" y="168" width="209" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+    <text x="665" y="187" font-size="12" font-weight="700" fill="#059669">4</text>
+    <text x="679" y="187" font-size="12" fill="#334155">Claude Cert Prep Tracks</text>
+  </g>
+</svg>
