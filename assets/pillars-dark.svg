@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="100%" role="img" aria-label="Core TPM and AI Architecture Pillars">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="440" height="98" rx="12" fill="#0f172a" stroke="#334155" />
+    <text x="20" y="30" font-size="14" font-weight="700" fill="#38bdf8">01 · Agentic &amp; MCP Platform Engineering</text>
+    <text x="20" y="54" font-size="12.5" fill="#cbd5e1">Built 5-tier open-source MCP megarepo (534+ skills,</text>
+    <text x="20" y="73" font-size="12.5" fill="#cbd5e1">120 FastMCP servers, CLI wizard, Docker &amp; CI gates).</text>
+
+    <!-- Card 2 -->
+    <rect x="460" y="0" width="440" height="98" rx="12" fill="#0f172a" stroke="#334155" />
+    <text x="480" y="30" font-size="14" font-weight="700" fill="#a78bfa">02 · AI Evals, FinOps &amp; Governance</text>
+    <text x="480" y="54" font-size="12.5" fill="#cbd5e1">Automated pass@k regression gating, LLM token cache</text>
+    <text x="480" y="73" font-size="12.5" fill="#cbd5e1">ROI, OWASP red-teaming &amp; EU AI Act readiness checks.</text>
+
+    <!-- Card 3 -->
+    <rect x="0" y="114" width="440" height="98" rx="12" fill="#0f172a" stroke="#334155" />
+    <text x="20" y="144" font-size="14" font-weight="700" fill="#34d399">03 · Large-Scale Program &amp; Launch ORR</text>
+    <text x="20" y="168" font-size="12.5" fill="#cbd5e1">Critical-path DAG scheduling, Monte Carlo P50/P80/P95</text>
+    <text x="20" y="187" font-size="12.5" fill="#cbd5e1">forecasting, RAID governance &amp; Tier-0 Go/No-Go ORR.</text>
+
+    <!-- Card 4 -->
+    <rect x="460" y="114" width="440" height="98" rx="12" fill="#0f172a" stroke="#334155" />
+    <text x="480" y="144" font-size="14" font-weight="700" fill="#fb923c">04 · Hands-On Full-Stack Delivery</text>
+    <text x="480" y="168" font-size="12.5" fill="#cbd5e1">Shipped AnthropicExams.com (Next.js/Firebase/Voice AI)</text>
+    <text x="480" y="187" font-size="12.5" fill="#cbd5e1">&amp; developer productivity tools used by 300+ engineers.</text>
+  </g>
+</svg>
