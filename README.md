@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg">
-    <img alt="Santanu Majumdar — TPM Leader at Amazon India | AI Architecture & MCP Infrastructure" src="./assets/hero-banner-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg?v=2">
+    <img alt="Santanu Majumdar — TPM Leader at Amazon India | AI Architecture & MCP Infrastructure" src="./assets/hero-banner-dark.svg?v=2" width="100%">
   </picture>
 </div>
 
@@ -26,9 +26,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg">
-    <img alt="Core Engineering and TPM Leadership Pillars" src="./assets/pillars-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg?v=2">
+    <img alt="Core Engineering and TPM Leadership Pillars" src="./assets/pillars-dark.svg?v=2" width="100%">
   </picture>
 </div>
 
@@ -38,9 +38,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
-    <img alt="Flagship Shipped Platforms" src="./assets/projects-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg?v=2">
+    <img alt="Flagship Shipped Platforms" src="./assets/projects-dark.svg?v=2" width="100%">
   </picture>
 </div>
 
