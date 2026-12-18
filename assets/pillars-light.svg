@@ -21,7 +21,7 @@
     <!-- Card 4 -->
     <rect x="460" y="114" width="440" height="98" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
     <text x="480" y="144" font-size="14" font-weight="700" fill="#ea580c">04 · Hands-On Full-Stack Delivery</text>
-    <text x="480" y="168" font-size="12.5" fill="#334155">Shipped AnthropicExams.com (Next.js/Firebase/Voice AI)</text>
-    <text x="480" y="187" font-size="12.5" fill="#334155">&amp; developer productivity tools used by 300+ engineers.</text>
+    <text x="480" y="168" font-size="12.5" fill="#334155">Built Freefall OS (Swift/Python macOS AI agent),</text>
+    <text x="480" y="187" font-size="12.5" fill="#334155">Adda Focus PWA &amp; production TPM ops tooling.</text>
   </g>
 </svg>

@@ -16,7 +16,6 @@
 <div align="center">
   <a href="https://linkedin.com/in/santanumajumdar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://topmate.io/santanumajumdar"><img src="https://img.shields.io/badge/Topmate_1:1-FF6B6B?style=flat-square" alt="Topmate" /></a>
-  <a href="https://anthropicexams.com"><img src="https://img.shields.io/badge/AnthropicExams.com-D97757?style=flat-square" alt="AnthropicExams" /></a>
   <a href="https://santanumajumdar.github.io/claude-tpm-mcp-skills/"><img src="https://img.shields.io/badge/534+_MCP_Skills-8B5CF6?style=flat-square" alt="MCP Skills Registry" /></a>
   <a href="mailto:santanu.majumdar@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
@@ -50,10 +49,10 @@
     <b>Quick Links:</b>
     <a href="https://github.com/santanumajumdar/claude-tpm-mcp-skills">Claude TPM MCP Skills</a> ·
     <a href="https://santanumajumdar.github.io/claude-tpm-mcp-skills/">MCP Registry</a> ·
-    <a href="https://anthropicexams.com">AnthropicExams.com</a> ·
     <a href="https://santanumajumdar.github.io/Adda/">Adda Focus PWA</a> ·
     <a href="https://github.com/santanumajumdar/ai-risk-detector">AI Risk Detector</a> ·
-    <a href="https://github.com/santanumajumdar/cross-team-dependency-mapper">Dependency Mapper</a>
+    <a href="https://github.com/santanumajumdar/cross-team-dependency-mapper">Dependency Mapper</a> ·
+    <a href="https://github.com/santanumajumdar/whisper-voice-notes">Whisper Voice Notes</a>
   </sub>
 </p>
 

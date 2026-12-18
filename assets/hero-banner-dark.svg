@@ -50,7 +50,7 @@
     <text x="506" y="187" font-size="12" fill="#e2e8f0">Annual Commits</text>
 
     <rect x="651" y="168" width="209" height="30" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" />
-    <text x="665" y="187" font-size="12" font-weight="700" fill="#34d399">4</text>
-    <text x="679" y="187" font-size="12" fill="#e2e8f0">Claude Cert Prep Tracks</text>
+    <text x="665" y="187" font-size="12" font-weight="700" fill="#34d399">25+</text>
+    <text x="694" y="187" font-size="12" fill="#e2e8f0">Open-Source AI Repos</text>
   </g>
 </svg>
