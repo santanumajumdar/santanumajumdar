@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%" role="img" aria-label="Flagship Shipped Platforms">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="440" height="154" rx="12" fill="#0f172a" stroke="#334155" />
+    <rect x="0" y="18" width="4" height="32" rx="2" fill="#38bdf8" />
+    <text x="20" y="28" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="0.5">OPEN SOURCE · MCP INFRASTRUCTURE</text>
+    <text x="20" y="52" font-size="16" font-weight="700" fill="#f8fafc">Claude TPM MCP Skills</text>
+    <text x="20" y="76" font-size="12.5" fill="#cbd5e1">5-tier AI &amp; TPM platform featuring 534+ curated skills,</text>
+    <text x="20" y="95" font-size="12.5" fill="#cbd5e1">120 FastMCP servers, Tier-5 swarms, CLI wizard &amp; CI.</text>
+    <rect x="20" y="114" width="64" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="52.0" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Python</text>
+    <rect x="92" y="114" width="71" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="127.5" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">FastMCP</text>
+    <rect x="171" y="114" width="64" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="203.0" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Docker</text>
+    <rect x="243" y="114" width="71" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="278.5" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Actions</text>
+    <rect x="460" y="0" width="440" height="154" rx="12" fill="#0f172a" stroke="#334155" />
+    <rect x="460" y="18" width="4" height="32" rx="2" fill="#a78bfa" />
+    <text x="480" y="28" font-size="10.5" font-weight="700" fill="#a78bfa" letter-spacing="0.5">PRIVATE BETA · AUTONOMOUS OS AGENT</text>
+    <text x="480" y="52" font-size="16" font-weight="700" fill="#f8fafc">Freefall OS</text>
+    <text x="480" y="76" font-size="12.5" fill="#cbd5e1">6-phase realtime voice &amp; screen macOS copilot with dual-brain</text>
+    <text x="480" y="95" font-size="12.5" fill="#cbd5e1">routing, SQLite memory graph, tool forge &amp; Chrome CDP.</text>
+    <rect x="480" y="114" width="57" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="508.5" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Swift</text>
+    <rect x="545" y="114" width="64" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="577.0" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Python</text>
+    <rect x="617" y="114" width="99" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="666.5" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Gemini Live</text>
+    <rect x="724" y="114" width="56" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="752.0" y="130" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">MCP</text>
+    <rect x="0" y="168" width="440" height="154" rx="12" fill="#0f172a" stroke="#334155" />
+    <rect x="0" y="186" width="4" height="32" rx="2" fill="#34d399" />
+    <text x="20" y="196" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="0.5">LIVE PLATFORM · 300+ ENGINEERS</text>
+    <text x="20" y="220" font-size="16" font-weight="700" fill="#f8fafc">AnthropicExams.com</text>
+    <text x="20" y="244" font-size="12.5" fill="#cbd5e1">Claude certification practice platform across 4 exam tracks</text>
+    <text x="20" y="263" font-size="12.5" fill="#cbd5e1">(CCAO-F, CCDV-F, CCAR-F/P) with Voice Interview Beta.</text>
+    <rect x="20" y="282" width="71" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="55.5" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Next.js</text>
+    <rect x="99" y="282" width="92" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="145.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript</text>
+    <rect x="199" y="282" width="78" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="238.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Tailwind</text>
+    <rect x="285" y="282" width="78" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="324.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Firebase</text>
+    <rect x="460" y="168" width="440" height="154" rx="12" fill="#0f172a" stroke="#334155" />
+    <rect x="460" y="186" width="4" height="32" rx="2" fill="#fb923c" />
+    <text x="480" y="196" font-size="10.5" font-weight="700" fill="#fb923c" letter-spacing="0.5">WEB APPS &amp; AGENT PROTOTYPES</text>
+    <text x="480" y="220" font-size="16" font-weight="700" fill="#f8fafc">Adda PWA + TPM Ops Suite</text>
+    <text x="480" y="244" font-size="12.5" fill="#cbd5e1">Distraction-free focus PWA plus production tools for Jira</text>
+    <text x="480" y="263" font-size="12.5" fill="#cbd5e1">triage, AI risk detection, RAG search &amp; dependency maps.</text>
+    <rect x="480" y="282" width="78" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="519.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">JS / PWA</text>
+    <rect x="566" y="282" width="56" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="594.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">RAG</text>
+    <rect x="630" y="282" width="85" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="672.5" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">Streamlit</text>
+    <rect x="723" y="282" width="64" height="24" rx="6" fill="#1e293b" stroke="#334155" />
+    <text x="755.0" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#e2e8f0">OpenAI</text>
+  </g>
+</svg>

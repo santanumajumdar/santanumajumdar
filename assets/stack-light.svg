@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 134" width="100%" role="img" aria-label="Technical Architecture and Stack">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="0" y="0" width="286" height="132" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+    <text x="18" y="28" font-size="13.5" font-weight="700" fill="#0284c7">AI &amp; Agentic Systems</text>
+    <text x="18" y="52" font-size="12" fill="#334155">Anthropic Claude · OpenAI · Gemini</text>
+    <text x="18" y="73" font-size="12" fill="#334155">Model Context Protocol (FastMCP)</text>
+    <text x="18" y="94" font-size="12" fill="#334155">Autonomous Voice &amp; Desktop Agents</text>
+    <text x="18" y="115" font-size="12" fill="#334155">RAG · pass@k Evals · Guardrails</text>
+    <rect x="307" y="0" width="286" height="132" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+    <text x="325" y="28" font-size="13.5" font-weight="700" fill="#7c3aed">Languages &amp; Core Stack</text>
+    <text x="325" y="52" font-size="12" fill="#334155">Python · Swift (macOS 14+)</text>
+    <text x="325" y="73" font-size="12" fill="#334155">TypeScript · Next.js · React</text>
+    <text x="325" y="94" font-size="12" fill="#334155">PostgreSQL · SQLite · Firebase</text>
+    <text x="325" y="115" font-size="12" fill="#334155">Chrome Extensions (MV3) · CDP</text>
+    <rect x="614" y="0" width="286" height="132" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+    <text x="632" y="28" font-size="13.5" font-weight="700" fill="#059669">Cloud, Infra &amp; TPM Ops</text>
+    <text x="632" y="52" font-size="12" fill="#334155">AWS · Docker · GitHub Actions</text>
+    <text x="632" y="73" font-size="12" fill="#334155">Critical Path (CPM) &amp; Monte Carlo</text>
+    <text x="632" y="94" font-size="12" fill="#334155">Token FinOps &amp; Latency Caching</text>
+    <text x="632" y="115" font-size="12" fill="#334155">EU AI Act &amp; NIST AI RMF Readiness</text>
+  </g>
+</svg>
